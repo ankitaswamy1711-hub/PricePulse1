@@ -1,0 +1,30 @@
+{
+  "source_dataset": "UCI Machine Learning Repository - Online Retail (ID 352)",
+  "license": "CC BY 4.0",
+  "initial_raw_rows": 541909,
+  "after_missing_value_filter": 540455,
+  "after_duplicate_removal": 535187,
+  "after_validity_and_cancellation_filter": 522537,
+  "after_outlier_filter": 509172,
+  "outlier_bounds": {
+    "quantity_min": 1.0,
+    "quantity_max": 100.0,
+    "unit_price_min": 0.29,
+    "unit_price_max": 16.63
+  },
+  "selected_products_count": 100,
+  "selected_transactions_count": 97038,
+  "panel_rows_count": 73542,
+  "date_range": {
+    "start": "2010-12-01 08:00:00",
+    "end": "2011-12-09 12:00:00"
+  },
+  "category_distribution": {
+    "Bags & Accessories": 22,
+    "General Merchandise": 20,
+    "Home & Decor": 17,
+    "Kitchen & Dining": 26,
+    "Lighting & Seasonal": 14,
+    "Stationery & Gifts": 1
+  }
+}

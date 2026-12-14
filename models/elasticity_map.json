@@ -1,0 +1,912 @@
+{
+  "category_elasticities": {
+    "Bags & Accessories": -0.9459,
+    "General Merchandise": -1.5045,
+    "Home & Decor": -1.2713,
+    "Kitchen & Dining": -1.0735,
+    "Lighting & Seasonal": -1.3487,
+    "Stationery & Gifts": -1.3966
+  },
+  "products": {
+    "PROD-001": {
+      "product_id": "PROD-001",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -2.1355,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.8601,
+      "method": "bayesian_shrinkage",
+      "train_observations": 1207
+    },
+    "PROD-002": {
+      "product_id": "PROD-002",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.8507,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.534,
+      "method": "bayesian_shrinkage",
+      "train_observations": 1073
+    },
+    "PROD-003": {
+      "product_id": "PROD-003",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -6.214,
+      "category_elasticity": -1.5045,
+      "elasticity": -2.8016,
+      "method": "bayesian_shrinkage",
+      "train_observations": 1059
+    },
+    "PROD-004": {
+      "product_id": "PROD-004",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -0.6306,
+      "category_elasticity": -1.3487,
+      "elasticity": -0.8819,
+      "method": "bayesian_shrinkage",
+      "train_observations": 1041
+    },
+    "PROD-005": {
+      "product_id": "PROD-005",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -0.901,
+      "category_elasticity": -1.0735,
+      "elasticity": -0.9614,
+      "method": "bayesian_shrinkage",
+      "train_observations": 956
+    },
+    "PROD-006": {
+      "product_id": "PROD-006",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -0.7136,
+      "category_elasticity": -1.5045,
+      "elasticity": -0.9904,
+      "method": "bayesian_shrinkage",
+      "train_observations": 843
+    },
+    "PROD-007": {
+      "product_id": "PROD-007",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -0.9946,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.0222,
+      "method": "bayesian_shrinkage",
+      "train_observations": 809
+    },
+    "PROD-008": {
+      "product_id": "PROD-008",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.4654,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.3975,
+      "method": "bayesian_shrinkage",
+      "train_observations": 760
+    },
+    "PROD-009": {
+      "product_id": "PROD-009",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -0.8666,
+      "category_elasticity": -1.0735,
+      "elasticity": -0.939,
+      "method": "bayesian_shrinkage",
+      "train_observations": 803
+    },
+    "PROD-010": {
+      "product_id": "PROD-010",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -0.7682,
+      "category_elasticity": -1.0735,
+      "elasticity": -0.8751,
+      "method": "bayesian_shrinkage",
+      "train_observations": 785
+    },
+    "PROD-011": {
+      "product_id": "PROD-011",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -0.7389,
+      "category_elasticity": -1.0735,
+      "elasticity": -0.856,
+      "method": "bayesian_shrinkage",
+      "train_observations": 798
+    },
+    "PROD-012": {
+      "product_id": "PROD-012",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.3748,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.3386,
+      "method": "bayesian_shrinkage",
+      "train_observations": 808
+    },
+    "PROD-013": {
+      "product_id": "PROD-013",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -2.4232,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.9061,
+      "method": "bayesian_shrinkage",
+      "train_observations": 613
+    },
+    "PROD-014": {
+      "product_id": "PROD-014",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.3258,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.1928,
+      "method": "bayesian_shrinkage",
+      "train_observations": 725
+    },
+    "PROD-015": {
+      "product_id": "PROD-015",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.282,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.2783,
+      "method": "bayesian_shrinkage",
+      "train_observations": 686
+    },
+    "PROD-016": {
+      "product_id": "PROD-016",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.0218,
+      "category_elasticity": -0.9459,
+      "elasticity": -0.9952,
+      "method": "bayesian_shrinkage",
+      "train_observations": 691
+    },
+    "PROD-017": {
+      "product_id": "PROD-017",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -0.7115,
+      "category_elasticity": -0.9459,
+      "elasticity": -0.7935,
+      "method": "bayesian_shrinkage",
+      "train_observations": 691
+    },
+    "PROD-018": {
+      "product_id": "PROD-018",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -1.3672,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.3607,
+      "method": "bayesian_shrinkage",
+      "train_observations": 368
+    },
+    "PROD-019": {
+      "product_id": "PROD-019",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -0.862,
+      "category_elasticity": -1.0735,
+      "elasticity": -0.936,
+      "method": "bayesian_shrinkage",
+      "train_observations": 756
+    },
+    "PROD-020": {
+      "product_id": "PROD-020",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -0.4754,
+      "category_elasticity": -1.0735,
+      "elasticity": -0.6847,
+      "method": "bayesian_shrinkage",
+      "train_observations": 768
+    },
+    "PROD-021": {
+      "product_id": "PROD-021",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -0.4849,
+      "category_elasticity": -1.3487,
+      "elasticity": -0.7872,
+      "method": "bayesian_shrinkage",
+      "train_observations": 649
+    },
+    "PROD-022": {
+      "product_id": "PROD-022",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.7895,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.6897,
+      "method": "bayesian_shrinkage",
+      "train_observations": 744
+    },
+    "PROD-023": {
+      "product_id": "PROD-023",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.714,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.6406,
+      "method": "bayesian_shrinkage",
+      "train_observations": 747
+    },
+    "PROD-024": {
+      "product_id": "PROD-024",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.9607,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.6502,
+      "method": "bayesian_shrinkage",
+      "train_observations": 589
+    },
+    "PROD-025": {
+      "product_id": "PROD-025",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.0088,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.1007,
+      "method": "bayesian_shrinkage",
+      "train_observations": 698
+    },
+    "PROD-026": {
+      "product_id": "PROD-026",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.5123,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.4279,
+      "method": "bayesian_shrinkage",
+      "train_observations": 716
+    },
+    "PROD-027": {
+      "product_id": "PROD-027",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.398,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.2844,
+      "method": "bayesian_shrinkage",
+      "train_observations": 728
+    },
+    "PROD-028": {
+      "product_id": "PROD-028",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.8789,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.7479,
+      "method": "bayesian_shrinkage",
+      "train_observations": 647
+    },
+    "PROD-029": {
+      "product_id": "PROD-029",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.4582,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.4744,
+      "method": "bayesian_shrinkage",
+      "train_observations": 695
+    },
+    "PROD-030": {
+      "product_id": "PROD-030",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -0.8871,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.0216,
+      "method": "bayesian_shrinkage",
+      "train_observations": 645
+    },
+    "PROD-031": {
+      "product_id": "PROD-031",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.2322,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.1766,
+      "method": "bayesian_shrinkage",
+      "train_observations": 607
+    },
+    "PROD-032": {
+      "product_id": "PROD-032",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -0.1559,
+      "category_elasticity": -0.9459,
+      "elasticity": -0.4936,
+      "method": "bayesian_shrinkage",
+      "train_observations": 672
+    },
+    "PROD-033": {
+      "product_id": "PROD-033",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -0.6946,
+      "category_elasticity": -1.0735,
+      "elasticity": -0.8272,
+      "method": "bayesian_shrinkage",
+      "train_observations": 690
+    },
+    "PROD-034": {
+      "product_id": "PROD-034",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -1.4952,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.4439,
+      "method": "bayesian_shrinkage",
+      "train_observations": 684
+    },
+    "PROD-035": {
+      "product_id": "PROD-035",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.3267,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.3889,
+      "method": "bayesian_shrinkage",
+      "train_observations": 668
+    },
+    "PROD-036": {
+      "product_id": "PROD-036",
+      "category": "Stationery & Gifts",
+      "raw_log_log_coeff": -1.3966,
+      "category_elasticity": -1.3966,
+      "elasticity": -1.3966,
+      "method": "bayesian_shrinkage",
+      "train_observations": 678
+    },
+    "PROD-037": {
+      "product_id": "PROD-037",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -0.7877,
+      "category_elasticity": -1.2713,
+      "elasticity": -0.957,
+      "method": "bayesian_shrinkage",
+      "train_observations": 578
+    },
+    "PROD-038": {
+      "product_id": "PROD-038",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -1.5392,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.4725,
+      "method": "bayesian_shrinkage",
+      "train_observations": 223
+    },
+    "PROD-039": {
+      "product_id": "PROD-039",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -0.943,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.0579,
+      "method": "bayesian_shrinkage",
+      "train_observations": 595
+    },
+    "PROD-040": {
+      "product_id": "PROD-040",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.6063,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.3752,
+      "method": "bayesian_shrinkage",
+      "train_observations": 541
+    },
+    "PROD-041": {
+      "product_id": "PROD-041",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.0439,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.0543,
+      "method": "bayesian_shrinkage",
+      "train_observations": 573
+    },
+    "PROD-042": {
+      "product_id": "PROD-042",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.3882,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.4289,
+      "method": "bayesian_shrinkage",
+      "train_observations": 626
+    },
+    "PROD-043": {
+      "product_id": "PROD-043",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.1879,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.2987,
+      "method": "bayesian_shrinkage",
+      "train_observations": 519
+    },
+    "PROD-044": {
+      "product_id": "PROD-044",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.3499,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.2085,
+      "method": "bayesian_shrinkage",
+      "train_observations": 577
+    },
+    "PROD-045": {
+      "product_id": "PROD-045",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.521,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.4336,
+      "method": "bayesian_shrinkage",
+      "train_observations": 564
+    },
+    "PROD-046": {
+      "product_id": "PROD-046",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.7459,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.6614,
+      "method": "bayesian_shrinkage",
+      "train_observations": 421
+    },
+    "PROD-047": {
+      "product_id": "PROD-047",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -2.1591,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.93,
+      "method": "bayesian_shrinkage",
+      "train_observations": 521
+    },
+    "PROD-048": {
+      "product_id": "PROD-048",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": null,
+      "category_elasticity": -0.9459,
+      "elasticity": -0.9459,
+      "method": "category_prior",
+      "train_observations": 498
+    },
+    "PROD-049": {
+      "product_id": "PROD-049",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -1.3442,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.3458,
+      "method": "bayesian_shrinkage",
+      "train_observations": 542
+    },
+    "PROD-050": {
+      "product_id": "PROD-050",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.9211,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.5798,
+      "method": "bayesian_shrinkage",
+      "train_observations": 512
+    },
+    "PROD-051": {
+      "product_id": "PROD-051",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.6621,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.4561,
+      "method": "bayesian_shrinkage",
+      "train_observations": 578
+    },
+    "PROD-052": {
+      "product_id": "PROD-052",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -2.1764,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.7904,
+      "method": "bayesian_shrinkage",
+      "train_observations": 596
+    },
+    "PROD-053": {
+      "product_id": "PROD-053",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -2.2806,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.8135,
+      "method": "bayesian_shrinkage",
+      "train_observations": 488
+    },
+    "PROD-054": {
+      "product_id": "PROD-054",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.2313,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.1761,
+      "method": "bayesian_shrinkage",
+      "train_observations": 448
+    },
+    "PROD-055": {
+      "product_id": "PROD-055",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -0.6446,
+      "category_elasticity": -1.0735,
+      "elasticity": -0.7947,
+      "method": "bayesian_shrinkage",
+      "train_observations": 414
+    },
+    "PROD-056": {
+      "product_id": "PROD-056",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.2803,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.1632,
+      "method": "bayesian_shrinkage",
+      "train_observations": 570
+    },
+    "PROD-057": {
+      "product_id": "PROD-057",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.0766,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.0308,
+      "method": "bayesian_shrinkage",
+      "train_observations": 513
+    },
+    "PROD-058": {
+      "product_id": "PROD-058",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -0.0238,
+      "category_elasticity": -0.9459,
+      "elasticity": -0.8415,
+      "method": "shrinkage_adjusted",
+      "train_observations": 589
+    },
+    "PROD-059": {
+      "product_id": "PROD-059",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -2.0776,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.7954,
+      "method": "bayesian_shrinkage",
+      "train_observations": 533
+    },
+    "PROD-060": {
+      "product_id": "PROD-060",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -0.8307,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.0665,
+      "method": "bayesian_shrinkage",
+      "train_observations": 508
+    },
+    "PROD-061": {
+      "product_id": "PROD-061",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.8706,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.5916,
+      "method": "bayesian_shrinkage",
+      "train_observations": 565
+    },
+    "PROD-062": {
+      "product_id": "PROD-062",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.6516,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.4492,
+      "method": "bayesian_shrinkage",
+      "train_observations": 560
+    },
+    "PROD-063": {
+      "product_id": "PROD-063",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -0.1965,
+      "category_elasticity": -0.9459,
+      "elasticity": -0.4936,
+      "method": "bayesian_shrinkage",
+      "train_observations": 557
+    },
+    "PROD-064": {
+      "product_id": "PROD-064",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -1.4805,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.4344,
+      "method": "bayesian_shrinkage",
+      "train_observations": 476
+    },
+    "PROD-065": {
+      "product_id": "PROD-065",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.1432,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.188,
+      "method": "bayesian_shrinkage",
+      "train_observations": 563
+    },
+    "PROD-066": {
+      "product_id": "PROD-066",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -1.6943,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.5733,
+      "method": "bayesian_shrinkage",
+      "train_observations": 292
+    },
+    "PROD-067": {
+      "product_id": "PROD-067",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -1.6497,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.5443,
+      "method": "bayesian_shrinkage",
+      "train_observations": 569
+    },
+    "PROD-068": {
+      "product_id": "PROD-068",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -2.2686,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.8057,
+      "method": "bayesian_shrinkage",
+      "train_observations": 566
+    },
+    "PROD-069": {
+      "product_id": "PROD-069",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.8827,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.6687,
+      "method": "bayesian_shrinkage",
+      "train_observations": 549
+    },
+    "PROD-070": {
+      "product_id": "PROD-070",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.4624,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.2816,
+      "method": "bayesian_shrinkage",
+      "train_observations": 516
+    },
+    "PROD-071": {
+      "product_id": "PROD-071",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -1.3425,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.3447,
+      "method": "bayesian_shrinkage",
+      "train_observations": 553
+    },
+    "PROD-072": {
+      "product_id": "PROD-072",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.0669,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.1385,
+      "method": "bayesian_shrinkage",
+      "train_observations": 501
+    },
+    "PROD-073": {
+      "product_id": "PROD-073",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.0755,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.2256,
+      "method": "bayesian_shrinkage",
+      "train_observations": 556
+    },
+    "PROD-074": {
+      "product_id": "PROD-074",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -0.8473,
+      "category_elasticity": -1.0735,
+      "elasticity": -0.9264,
+      "method": "bayesian_shrinkage",
+      "train_observations": 376
+    },
+    "PROD-075": {
+      "product_id": "PROD-075",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -2.2225,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.9712,
+      "method": "bayesian_shrinkage",
+      "train_observations": 534
+    },
+    "PROD-076": {
+      "product_id": "PROD-076",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.6378,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.5911,
+      "method": "bayesian_shrinkage",
+      "train_observations": 505
+    },
+    "PROD-077": {
+      "product_id": "PROD-077",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.7348,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.5033,
+      "method": "bayesian_shrinkage",
+      "train_observations": 357
+    },
+    "PROD-078": {
+      "product_id": "PROD-078",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.3372,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.2449,
+      "method": "bayesian_shrinkage",
+      "train_observations": 454
+    },
+    "PROD-079": {
+      "product_id": "PROD-079",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -0.3168,
+      "category_elasticity": -0.9459,
+      "elasticity": -0.5369,
+      "method": "bayesian_shrinkage",
+      "train_observations": 504
+    },
+    "PROD-080": {
+      "product_id": "PROD-080",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -1.8021,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.6434,
+      "method": "bayesian_shrinkage",
+      "train_observations": 474
+    },
+    "PROD-081": {
+      "product_id": "PROD-081",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.0914,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.0404,
+      "method": "bayesian_shrinkage",
+      "train_observations": 487
+    },
+    "PROD-082": {
+      "product_id": "PROD-082",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.7261,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.5669,
+      "method": "bayesian_shrinkage",
+      "train_observations": 359
+    },
+    "PROD-083": {
+      "product_id": "PROD-083",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -0.1348,
+      "category_elasticity": -0.9459,
+      "elasticity": -0.4936,
+      "method": "bayesian_shrinkage",
+      "train_observations": 529
+    },
+    "PROD-084": {
+      "product_id": "PROD-084",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.4008,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.4371,
+      "method": "bayesian_shrinkage",
+      "train_observations": 490
+    },
+    "PROD-085": {
+      "product_id": "PROD-085",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -2.0342,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.7943,
+      "method": "bayesian_shrinkage",
+      "train_observations": 241
+    },
+    "PROD-086": {
+      "product_id": "PROD-086",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.0956,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.0432,
+      "method": "bayesian_shrinkage",
+      "train_observations": 460
+    },
+    "PROD-087": {
+      "product_id": "PROD-087",
+      "category": "Lighting & Seasonal",
+      "raw_log_log_coeff": -1.6692,
+      "category_elasticity": -1.3487,
+      "elasticity": -1.557,
+      "method": "bayesian_shrinkage",
+      "train_observations": 505
+    },
+    "PROD-088": {
+      "product_id": "PROD-088",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.9093,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.686,
+      "method": "bayesian_shrinkage",
+      "train_observations": 485
+    },
+    "PROD-089": {
+      "product_id": "PROD-089",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -2.0404,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.702,
+      "method": "bayesian_shrinkage",
+      "train_observations": 446
+    },
+    "PROD-090": {
+      "product_id": "PROD-090",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.7109,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.4878,
+      "method": "bayesian_shrinkage",
+      "train_observations": 474
+    },
+    "PROD-091": {
+      "product_id": "PROD-091",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -0.8537,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.0814,
+      "method": "bayesian_shrinkage",
+      "train_observations": 473
+    },
+    "PROD-092": {
+      "product_id": "PROD-092",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -1.5106,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.5085,
+      "method": "bayesian_shrinkage",
+      "train_observations": 510
+    },
+    "PROD-093": {
+      "product_id": "PROD-093",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.452,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.3888,
+      "method": "bayesian_shrinkage",
+      "train_observations": 484
+    },
+    "PROD-094": {
+      "product_id": "PROD-094",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -0.9697,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.1569,
+      "method": "bayesian_shrinkage",
+      "train_observations": 446
+    },
+    "PROD-095": {
+      "product_id": "PROD-095",
+      "category": "Home & Decor",
+      "raw_log_log_coeff": -1.4137,
+      "category_elasticity": -1.2713,
+      "elasticity": -1.3639,
+      "method": "bayesian_shrinkage",
+      "train_observations": 462
+    },
+    "PROD-096": {
+      "product_id": "PROD-096",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.3348,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.2433,
+      "method": "bayesian_shrinkage",
+      "train_observations": 492
+    },
+    "PROD-097": {
+      "product_id": "PROD-097",
+      "category": "Bags & Accessories",
+      "raw_log_log_coeff": -1.51,
+      "category_elasticity": -0.9459,
+      "elasticity": -1.3126,
+      "method": "bayesian_shrinkage",
+      "train_observations": 447
+    },
+    "PROD-098": {
+      "product_id": "PROD-098",
+      "category": "General Merchandise",
+      "raw_log_log_coeff": -2.1324,
+      "category_elasticity": -1.5045,
+      "elasticity": -1.9126,
+      "method": "bayesian_shrinkage",
+      "train_observations": 446
+    },
+    "PROD-099": {
+      "product_id": "PROD-099",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -1.4544,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.3211,
+      "method": "bayesian_shrinkage",
+      "train_observations": 415
+    },
+    "PROD-100": {
+      "product_id": "PROD-100",
+      "category": "Kitchen & Dining",
+      "raw_log_log_coeff": -2.0455,
+      "category_elasticity": -1.0735,
+      "elasticity": -1.7053,
+      "method": "bayesian_shrinkage",
+      "train_observations": 431
+    }
+  }
+}

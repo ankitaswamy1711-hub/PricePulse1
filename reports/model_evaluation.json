@@ -1,0 +1,63 @@
+{
+  "dataset_split": {
+    "train_rows": 58733,
+    "test_rows": 14709,
+    "split_strategy": "Chronological 80/20 split (zero future leakage)"
+  },
+  "price_prediction_models": {
+    "random_forest": {
+      "mae": 0.2668,
+      "rmse": 0.6507,
+      "r2": 0.9247
+    },
+    "xgboost": {
+      "mae": 0.2818,
+      "rmse": 0.6686,
+      "r2": 0.9205
+    },
+    "selected_best_model": "random_forest",
+    "top_feature_importances": {
+      "competitor_price": 0.5136,
+      "base_price": 0.2984,
+      "segment_enc": 0.145,
+      "product_id_enc": 0.0087,
+      "demand_ema": 0.0052,
+      "historical_demand": 0.0047,
+      "hour_of_day": 0.0038,
+      "stock_availability": 0.0035,
+      "seasonal_demand": 0.0035,
+      "current_inventory": 0.0031,
+      "month": 0.0026,
+      "day_of_week": 0.0024,
+      "previous_sales": 0.0023,
+      "category_enc": 0.0014,
+      "lag_price_1": 0.0012,
+      "discount_percentage": 0.0006,
+      "is_weekend": 0.0
+    }
+  },
+  "demand_forecasting_models": {
+    "random_forest": {
+      "mae": 6.0895,
+      "rmse": 12.2647,
+      "r2": 0.6254
+    },
+    "xgboost": {
+      "mae": 6.1465,
+      "rmse": 12.3113,
+      "r2": 0.6226
+    },
+    "selected_best_model": "random_forest",
+    "selected_metrics": {
+      "mae": 6.0895,
+      "rmse": 12.2647,
+      "r2": 0.6254
+    }
+  },
+  "price_elasticity_summary": {
+    "products_estimated": 100,
+    "mean_elasticity": -1.3179,
+    "min_elasticity": -2.8016,
+    "max_elasticity": -0.4936
+  }
+}
